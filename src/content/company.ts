@@ -1,5 +1,5 @@
 export const company = {
-  name: "Strata Tech",
+  name: "Aenvar",
   legalName: "53.461.946 ALEC ALEXANDRE GRACELLI",
   cnpj: "53.461.946/0001-11",
   city: "Mairiporã",

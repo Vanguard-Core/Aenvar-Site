@@ -46,7 +46,7 @@ export default function DashboardIllustration() {
                         </div>
 
                         <div className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-slate-400">
-                            strata.dashboard
+                            aenvar.dashboard
                         </div>
                     </div>
 
