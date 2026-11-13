@@ -5,6 +5,7 @@ import {
   Workflow,
   ShieldCheck,
   BarChart3,
+  Layers,
 } from "lucide-react";
 
 export const services = [
@@ -15,6 +16,13 @@ export const services = [
       "Aplicações completas com autenticação, dashboards, relatórios e regras de negócio.",
     items: ["Dashboards", "Login e permissões", "Relatórios", "Deploy"],
   },
+  {
+  icon: Layers,
+  title: "SAAS",
+  description:
+    "Plataformas SaaS escaláveis com gestão de usuários, assinaturas, pagamentos, dashboards e automações.",
+  items: ["Gestão de usuários", "Planos e assinaturas", "Pagamentos", "Dashboards e métricas"],
+},
   {
     icon: Database,
     title: "APIs e Backend",

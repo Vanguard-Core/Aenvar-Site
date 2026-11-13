@@ -30,6 +30,10 @@ export const metadata: Metadata = {
     authors: [{ name: company.name }],
     creator: company.name,
     publisher: company.name,
+      icons: {
+        icon: "/favicon.ico?v=2",
+        shortcut: "/favicon-16x16.png?v=2",
+    },
     openGraph: {
         title: `${company.name} | Desenvolvimento de Software Sob Medida`,
         description: company.description,
