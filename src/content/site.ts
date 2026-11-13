@@ -8,7 +8,7 @@ export const site = {
   cnpj: "53.461.946/0001-11",
   email: "gracellialec@gmail.com",
   whatsapp: {
-    phoneE164: "5511933111676",
+    phoneE164: "5511976053974",
     message:
       "Olá! Vim pelo site e quero um orçamento. Podemos conversar sobre meu projeto?",
   },

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import Header from "@/src/components/layout/Header";
+import AdaptiveHeader from "@/src/components/layout/AdaptiveHeader";
 import Footer from "@/src/components/layout/Footer";
 import { company } from "@/src/content/company";
 
@@ -47,7 +47,7 @@ export default function RootLayout({
     return (
         <html lang="pt-BR">
             <body className={inter.className}>
-                <Header />
+                <AdaptiveHeader />
                 {children}
                 <Footer />
             </body>
