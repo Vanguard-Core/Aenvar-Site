@@ -6,9 +6,9 @@ export const site = {
   city: "Mairiporã",
   state: "SP",
   cnpj: "53.461.946/0001-11",
-  email: "gracellialec@gmail.com",
+  email: "aenvardev@gmail.com",
   whatsapp: {
-    phoneE164: "5511976053974",
+    phoneE164: "5511929016092",
     message:
       "Olá! Vim pelo site e quero um orçamento. Podemos conversar sobre meu projeto?",
   },
