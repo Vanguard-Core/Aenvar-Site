@@ -19,16 +19,6 @@ export const cases = [
     url: undefined,
   },
   {
-    title: "Russo Parfum",
-    category: "E-commerce · Perfumaria",
-    description:
-      "Loja virtual de perfumes com catálogo, busca, painel administrativo, controle de estoque e acompanhamento de pedidos.",
-    techs: ["React", "Node.js", "PostgreSQL", "E-commerce"],
-    icon: Monitor,
-    image: undefined,
-    url: undefined,
-  },
-  {
     title: "Delled",
     category: "Catálogo digital & geração de leads",
     description:
@@ -36,7 +26,7 @@ export const cases = [
     techs: ["React", "Tailwind CSS", "Node.js"],
     icon: Monitor,
     image: "/images/projects/delled.jpg",
-    url: "https://delledproduct.tecnologia.ws/",
+    url: "https://delledcomp.com.br/",
     status: "Em desenvolvimento",
   },
   {
@@ -79,5 +69,15 @@ export const cases = [
     image: "/images/projects/talkaboutit.jpg",
     url: "https://play.google.com/store/apps/details?id=com.talkaboutit&hl=pt",
     status: "Em desenvolvimento",
+  },
+  {
+    title: "Russo Parfum",
+    category: "E-commerce · Perfumaria",
+    description:
+      "Loja virtual de perfumes com catálogo, busca, painel administrativo, controle de estoque e acompanhamento de pedidos.",
+    techs: ["React", "Node.js", "PostgreSQL", "E-commerce"],
+    icon: Monitor,
+    image: undefined,
+    url: undefined,
   },
 ];
